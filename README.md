@@ -38,7 +38,7 @@ Dibuat dengan template dan skrip DeInfis. Semua materinya fiktif. Klik gambar un
 - **Template:** proses, garis waktu, perbandingan, carousel, dan poster padat.
 - **Font bawaan:** Poppins dan Source Serif 4.
 - **Identitas warna:** warna sendiri lewat `brand.json`.
-- **Persetujuan ringkasan** sebelum desain dibuat.
+- **Persetujuan ringkasan** sebelum desain dibuat (dilewati jika kamu minta langsung dibuatkan).
 - **Pemeriksaan otomatis:** ekspor infografis ditolak jika ada teks keluar kanvas atau bertumpuk, isi terpotong, kontras rendah, isian template tersisa, atau unsur desain yang dilarang. Angka yang tidak ada di materi sumber diperingatkan.
 
 ## Pemasangan
@@ -52,14 +52,14 @@ Dibuat dengan template dan skrip DeInfis. Semua materinya fiktif. Klik gambar un
 ### Claude Code
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
+git clone https://github.com/Narzetts/deinfis.git
 mkdir -p ~/.claude/skills
-cp -r NAMA-REPO/deinfis ~/.claude/skills/
+cp -r deinfis/deinfis ~/.claude/skills/
 ```
 
 ## Kebutuhan
 
-Diperlukan Python 3 dan paket berikut jika belum tersedia:
+Diperlukan Python 3. Jika paket berikut belum tersedia, pasang dari folder utama repo:
 
 ```bash
 pip install -r requirements.txt
