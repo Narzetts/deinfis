@@ -140,4 +140,4 @@ deinfis/
 
 ## Lisensi
 
-Kode dan template memakai lisensi MIT, Copyright (c) 2026 Narzetta (lihat `LICENSE`). Font di `deinfis/assets/fonts/` memakai SIL Open Font License, teksnya ada di folder yang sama.
+Kode dan template memakai lisensi MIT, Copyright (c) 2026 Narzetts (lihat `LICENSE`). Font di `deinfis/assets/fonts/` memakai SIL Open Font License, teksnya ada di folder yang sama.
