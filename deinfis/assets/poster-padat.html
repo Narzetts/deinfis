@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8"><style>
+.canvas{font:calc(var(--w)/125)/1.35 Poppins,"DejaVu Sans",sans-serif;background:#eaf0f7;color:#14213d;display:flex;flex-direction:column}
+.canvas *{box-sizing:border-box}p{margin:.2em 0 .6em}
+header{background:#1b2c4f;color:#fff;padding:1.4em 2.4em;display:flex;justify-content:space-between;gap:2em}
+h1{margin:.2em 0;font-size:3.1em;line-height:1.08;text-transform:uppercase}h1 span{color:#f5a24b}
+.photos{display:flex;gap:.6em;align-items:center}
+.ph{border:2px dashed #8a97ad;background:#dbe3ee;color:#34435e;display:flex;align-items:center;justify-content:center;border-radius:.5em;min-height:5em;padding:.4em}
+.photos .ph{width:11em;height:7em}
+main{flex:1;display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:1.6em;padding:1em 2.4em}
+.col{display:flex;flex-direction:column;gap:.8em}.col>.card:last-child{flex:1}
+.h{display:flex;align-self:flex-start;border-radius:2em;overflow:visible;font-size:1.15em;color:#fff}
+.h i{font-style:normal;font-weight:700;background:#fff;color:#a55509;padding:.2em .7em;border-radius:2em 0 0 2em}
+.h b{padding:.2em 1.1em;border-radius:0 2em 2em 0}
+.navy,.h.navy b{background:#16294d;color:#fff}.teal,.h.teal b{background:#0f7f80;color:#fff}.orange,.h.orange b{background:#a55509;color:#fff}
+.card{background:#fff;border-radius:.8em;padding:1em;box-shadow:0 3px 8px rgba(20,33,61,.12)}
+.card.orange{background:#a55509}.card.teal{background:#0f7f80}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}.stats div{padding:.6em .8em;border-radius:.6em}.stats strong{display:block;font-size:1.8em}
+.bar{display:flex;margin:1em 0 .5em;border-radius:.5em;overflow:visible;font-weight:700;text-align:center}.bar span{padding:.4em}
+.row{display:flex;gap:.8em;align-items:center;padding:.45em 0;border-bottom:1px solid #e3e8f0}
+em{font-style:normal;font-weight:700;display:inline-flex;align-items:center;justify-content:center;width:2em;height:2em;border-radius:50%;flex:none}
+.flow{display:flex;justify-content:space-between;text-align:center;font-size:.85em}.flow div{display:flex;flex-direction:column;align-items:center;gap:.4em}
+.opsi{display:flex;padding:0;flex:1}.side{width:13em;padding:1em;border-radius:.8em 0 0 .8em;display:flex;flex-direction:column;gap:.4em}
+.side em{background:#fff;color:#14213d}.side strong{font-size:1.5em}.body{padding:.9em 1em;flex:1}
+.note{background:#fdf0e0;border-radius:.5em;padding:.5em .8em}
+.putusan{background:#16294d;color:#fff}.putusan h2{margin:.5em 0 0;font-size:1.9em;line-height:1.15;text-transform:uppercase}
+.donutwrap{display:flex;gap:1em;align-items:center;margin:1em 0}.donutwrap svg{width:12em;height:12em;flex:none}
+.al{background:#24395f;border-radius:.6em;padding:.5em .8em;margin:.4em 0}.al strong{font-size:1.8em;margin-right:.4em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.7em}.num{display:flex;gap:.6em;align-items:center}
+.ind{display:grid;grid-template-columns:11em 1fr 7em;gap:.8em;align-items:center;margin:.5em 0}.track{background:#e8ecf2;border-radius:1em}.track span{display:block;height:1em;border-radius:1em;background:#0f7f80}
+.qa{background:#fff;border-radius:.8em}.qa b{display:block;background:#16294d;color:#fff;padding:.6em 1em;border-radius:.8em .8em 0 0}.qa p{padding:.7em 1em;margin:0}
+.kesimpulan{margin:0 2.4em;font-size:1.1em;padding:1em 1.4em}
+footer{display:grid;grid-template-columns:1fr 2fr;gap:2em;padding:1em 2.4em;font-size:.82em}
+.tim{display:grid;grid-template-columns:repeat(3,1fr);gap:.7em;margin-top:.6em}.tim div{display:flex;gap:.5em;align-items:center}.tim em{background:#c9d3e3}
+.ref{columns:3;margin:.4em 0;padding-left:1.4em}
+</style><div class="canvas">
+<header><div><div>[Logo] [Nama institusi] / [Kelompok]</div><h1>[Judul baris satu]<br><span>[Kata kunci judul]</span></h1><div>[Subjudul: sudut pandang dan tujuan]</div></div>
+<div class="photos"><div class="ph">[Foto 1]</div><div class="ph">[Foto 2]</div><div class="ph">[Foto 3]</div></div></header>
+<main><div class="col">
+<div class="h navy"><i data-urut>01</i><b>Latar Belakang</b></div><div class="card"><div class="stats"><div class="teal"><strong>[A]</strong>[Label]</div><div class="navy"><strong>[B]</strong>[Label]</div><div class="orange"><strong>[C]</strong>[Label]</div></div><div class="bar" data-contoh><span class="orange" style="flex:30">[X]</span><span class="teal" style="flex:35">[Y]</span><span class="navy" style="flex:20">[Z]</span></div><p>[Inti masalah]</p></div>
+<div class="h teal"><i data-urut>02</i><b>Peran Utama</b></div><div class="card"><div class="row"><em class="navy" data-urut>1</em><div><b>[Peran]</b><br>[Penjelasan]</div></div><div class="row"><em class="teal" data-urut>2</em><div><b>[Peran]</b><br>[Penjelasan]</div></div><div class="row"><em class="orange" data-urut>3</em><div><b>[Peran]</b><br>[Penjelasan]</div></div></div>
+<div class="h orange"><i data-urut>03</i><b>Alur Proses</b></div><div class="card"><div class="flow"><div><em class="navy" data-urut>1</em>[Tahap]</div><div><em class="teal" data-urut>2</em>[Tahap]</div><div><em class="orange" data-urut>3</em>[Tahap]</div><div><em class="navy" data-urut>4</em>[Tahap]</div><div><em class="teal" data-urut>5</em>[Tahap]</div><div><em class="orange" data-urut>6</em>[Tahap]</div></div></div>
+<div class="h teal"><i data-urut>06</i><b>Penerima Manfaat</b></div><div class="card"><p>[Siapa menerima manfaat]</p><div class="note">[Apa yang dikorbankan]</div></div>
+<div class="h navy"><i data-urut>07</i><b>Indikator</b></div><div class="card"><div class="ind"><span>[Indikator]</span><div class="track" data-contoh><span style="width:50%"></span></div><b>[Target]</b></div><div class="ind"><span>[Indikator]</span><div class="track" data-contoh><span style="width:50%"></span></div><b>[Target]</b></div><div class="ind"><span>[Indikator]</span><div class="track" data-contoh><span style="width:40%"></span></div><b>[Target]</b></div><div class="ind"><span>[Indikator]</span><div class="track" data-contoh><span style="width:30%"></span></div><b>[Target]</b></div><p>[Catatan status angka: target atau hasil]</p></div>
+</div><div class="col">
+<div class="h navy"><i data-urut>04</i><b>Analisis Opsi</b></div><div class="card opsi"><div class="side orange"><em data-urut>A</em><b>[Nama opsi A]</b><strong>[Nilai]</strong><div class="ph">[Foto A]</div></div>
+<div class="body"><b>Manfaat</b><p>[Manfaat utama]</p><b>Risiko</b><p>[Risiko utama]</p><div class="note"><b>Sikap:</b> [Syarat atau catatan]</div></div></div><div class="card opsi"><div class="side teal"><em data-urut>B</em><b>[Nama opsi B]</b><strong>[Nilai]</strong><div class="ph">[Foto B]</div></div>
+<div class="body"><b>Manfaat</b><p>[Manfaat utama]</p><b>Risiko</b><p>[Risiko utama]</p><div class="note"><b>Sikap:</b> [Syarat atau catatan]</div></div></div><div class="card opsi"><div class="side navy"><em data-urut>C</em><b>[Nama opsi C]</b><strong>[Nilai]</strong><div class="ph">[Foto C]</div></div>
+<div class="body"><b>Manfaat</b><p>[Manfaat utama]</p><b>Risiko</b><p>[Risiko utama]</p><div class="note"><b>Sikap:</b> [Syarat atau catatan]</div></div></div>
+<div class="h orange"><i data-urut>08</i><b>Kriteria Penilaian</b></div><div class="card"><div class="row"><em class="navy" data-urut>1</em><div><b>[Kriteria]</b><br>[Arti]</div></div><div class="row"><em class="teal" data-urut>2</em><div><b>[Kriteria]</b><br>[Arti]</div></div><div class="row"><em class="orange" data-urut>3</em><div><b>[Kriteria]</b><br>[Arti]</div></div></div>
+<div class="h navy"><i data-urut>09</i><b>Pengawasan</b></div><div class="card"><div class="two"><div class="num"><em class="teal" data-urut>1</em>[Poin 1]</div><div class="num"><em class="orange" data-urut>2</em>[Poin 2]</div><div class="num"><em class="teal" data-urut>3</em>[Poin 3]</div><div class="num"><em class="orange" data-urut>4</em>[Poin 4]</div><div class="num"><em class="teal" data-urut>5</em>[Poin 5]</div><div class="num"><em class="orange" data-urut>6</em>[Poin 6]</div><div class="num"><em class="teal" data-urut>7</em>[Poin 7]</div><div class="num"><em class="orange" data-urut>8</em>[Poin 8]</div></div></div>
+</div><div class="col">
+<div class="card putusan"><div class="h orange"><i data-urut>05</i><b>Keputusan</b></div><h2>[Keputusan utama]</h2><p>[Total dan dasar]</p><div class="donutwrap">
+<svg data-contoh viewBox="0 0 42 42"><circle cx="21" cy="21" r="15.9" fill="none" stroke="#1aa7a8" stroke-width="7"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#e8892b" stroke-width="7" stroke-dasharray="30 70" stroke-dashoffset="25" pathLength="100"/><text x="21" y="23" text-anchor="middle" font-size="5" fill="#fff">[Total]</text></svg>
+<div style="flex:1"><div class="al"><strong>[P1]%</strong>[Bagian 1]</div><div class="al"><strong>[P2]%</strong>[Bagian 2]</div></div></div><b>Alasan</b><p></p><div class="two"><div class="num"><em class="orange" data-urut>1</em>[Poin 1]</div><div class="num"><em class="orange" data-urut>2</em>[Poin 2]</div><div class="num"><em class="orange" data-urut>3</em>[Poin 3]</div><div class="num"><em class="orange" data-urut>4</em>[Poin 4]</div><div class="num"><em class="orange" data-urut>5</em>[Poin 5]</div><div class="num"><em class="orange" data-urut>6</em>[Poin 6]</div></div><p></p><div class="card orange">[Peringatan atau batasan]</div></div>
+<div class="h teal"><i data-urut>10</i><b>Pertanyaan dan Jawaban</b></div><div class="qa"><b><span data-urut>1.</span> [Pertanyaan]</b><p>[Jawaban ringkas dua sampai tiga kalimat]</p></div><div class="qa"><b><span data-urut>2.</span> [Pertanyaan]</b><p>[Jawaban ringkas dua sampai tiga kalimat]</p></div><div class="qa"><b><span data-urut>3.</span> [Pertanyaan]</b><p>[Jawaban ringkas dua sampai tiga kalimat]</p></div>
+</div></main>
+<div class="card teal kesimpulan"><b>[Kalimat kesimpulan utama.]</b> [Penegasan singkat.]</div>
+<footer><div><b>[Nama kelompok]</b><div class="tim"><div><em></em><span>[Nama]<br>[NIM]</span></div><div><em></em><span>[Nama]<br>[NIM]</span></div><div><em></em><span>[Nama]<br>[NIM]</span></div><div><em></em><span>[Nama]<br>[NIM]</span></div><div><em></em><span>[Nama]<br>[NIM]</span></div><div><em></em><span>[Nama]<br>[NIM]</span></div></div></div><div><b>Referensi</b><ol class="ref"><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li><li>[Sumber dari materi]</li></ol></div></footer></div>
